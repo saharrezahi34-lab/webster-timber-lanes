@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1C2333">
+
+    <title>Parties & Events | Webster Timber Lanes</title>
+
+    <meta name="description"
+        content="Bring your group together at Webster Timber Lanes in Abington. Explore birthdays, kids’ parties, corporate events, fundraisers and build a party inquiry.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Parties & Events | Webster Timber Lanes">
+    <meta property="og:description"
+        content="Bring your group together at Webster Timber Lanes in Abington. Explore celebrations, fundraisers and build a party inquiry.">
+    <meta property="og:image" content="assets/images/og-webster.png">
+    <meta property="og:site_name" content="Webster Timber Lanes">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Righteous&display=swap"
+        rel="stylesheet">
+
+    <script defer src="data/business.js"></script>
+    <script defer src="data/rates.js"></script>
+    <script defer src="data/events.js"></script>
+    <script defer src="data/leagues.js"></script>
+    <script defer src="js/main.js"></script>
+</head>
+
+<body class="page-party">
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <a class="brand" href="index.html" aria-label="Webster Timber Lanes home">
+                <span class="brand-mark" aria-hidden="true">WT</span>
+                <span>
+                    <strong>Webster Timber Lanes</strong>
+                    <small>Candlepin · Luci's Pizza Bar</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="go-bowling.html">Go Bowling</a></li>
+                    <li><a href="candlepin-101.html">Candlepin 101</a></li>
+                    <li><a href="parties-events.html" aria-current="page">Parties & Events</a></li>
+                    <li><a href="leagues-tournaments.html">Leagues</a></li>
+                    <li><a href="lucis-pizza-bar.html">Luci’s Pizza Bar</a></li>
+                    <li><a href="pro-shop.html">Pro Shop</a></li>
+                    <li><a href="visit-contact.html">Visit</a></li>
+                </ul>
+            </nav>
+
+            <a class="header-phone" href="tel:7818780219">
+                (781) 878-0219
+            </a>
+
+            <a class="button button-small" href="go-bowling.html#booking">
+                Book a Lane <span aria-hidden="true">↗</span>
+            </a>
+
+        </div>
+
+    </header>
+
+    <main id="main">
+
+        <section class="page-hero hero-party">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">BRING EVERYONE TOGETHER</p>
+
+                <h1>
+                    A reason to<br>
+                    <em>celebrate.</em>
+                </h1>
+
+                <p class="hero-lede">
+                    From birthdays and kids’ parties to team-building gatherings,
+                    Webster Timber Lanes is a place to bring your group together.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a class="button" href="#party-builder">
+                        Build a party request <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a class="button button-outline" href="go-bowling.html">
+                        Explore bowling
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual" role="img" aria-label="[Photo of candlepin bowling lanes – ask client]">
+
+                <div class="visual-caption">
+                    <span>NEW ENGLAND TRADITION</span>
+                    <strong>Small balls. Tall pins. Big fun.</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section event-intro">
+
+            <p class="eyebrow">MAKE IT A MOMENT</p>
+
+            <h2>
+                Room for <em>every occasion.</em>
+            </h2>
+
+            <p>
+                Tell us what you’re planning and the team can follow up
+                about availability and options.
+            </p>
+
+        </section>
+
+        <section class="event-list" id="event-list" aria-label="Event types">
+        </section>
+
+        <section class="section party-builder-section" id="party-builder">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">PARTY INQUIRY BUILDER</p>
+
+                <h2>
+                    Start with the <em>occasion.</em>
+                </h2>
+
+                <p>
+                    No prices are shown here. We’ll send you a quote
+                    after the team confirms your details.
+                </p>
+
+            </div>
+
+            <form id="party-form" class="feature-form">
+
+                <div class="step-indicator" id="party-step-label">
+                    STEP 1 OF 4 · EVENT TYPE
+                </div>
+
+                <div class="party-step" data-step="1">
+
+                    <label>
+                        What are you celebrating?
+
+                        <select name="event" required>
+                            <option value="">Choose an event</option>
+                        </select>
+                    </label>
+
+                </div>
+
+                <div class="party-step" data-step="2" hidden>
+
+                    <div class="form-grid">
+
+                        <label>
+                            Preferred date
+                            <input type="date" name="date" required>
+                        </label>
+
+                        <label>
+                            Number of guests
+                            <input type="number" name="guests" min="1" max="300" value="12" required>
+                        </label>
+
+                    </div>
+
+                    <p class="inline-message" id="party-lanes">
+                        Lanes needed: 2 (up to 6 guests per lane).
+                    </p>
+
+                </div>
+
+                <div class="party-step" data-step="3" hidden>
+
+                    <fieldset>
+
+                        <legend>
+                            Anything you’d like us to know?
+                            All extras are [Confirm with client].
+                        </legend>
+
+                        <label class="check-row">
+                            <input type="checkbox" name="pizza">
+                            Pizza
+                        </label>
+
+                        <label class="check-row">
+                            <input type="checkbox" name="drinks">
+                            Drinks
+                        </label>
+
+                        <label class="check-row">
+                            <input type="checkbox" name="private">
+                            Private area
+                        </label>
+
+                    </fieldset>
+
+                </div>
+
+                <div class="party-step" data-step="4" hidden>
+
+                    <div class="form-grid">
+
+                        <label>
+                            Your name
+                            <input name="name" required>
+                        </label>
+
+                        <label>
+                            Email
+                            <input name="email" type="email" required>
+                        </label>
+
+                        <label>
+                            US phone number
+                            <input name="phone" pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric"
+                                required>
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="form-actions">
+
+                    <button type="button" class="button button-outline" id="party-back" disabled>
+                        Back
+                    </button>
+
+                    <button type="button" class="button" id="party-next">
+                        Continue ↗
+                    </button>
+
+                    <button type="submit" class="button" id="party-submit" hidden>
+                        Send inquiry ↗
+                    </button>
+
+                </div>
+
+                <div id="party-summary" class="form-summary" hidden>
+                </div>
+
+                <p class="form-success" id="party-success" role="status" hidden>
+                    Thank you. Your party inquiry has been prepared in this browser.
+                    The team will need to confirm availability and options.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <a class="brand brand-light" href="index.html">
+
+                    <span class="brand-mark" aria-hidden="true">WT</span>
+
+                    <span>
+                        <strong>Webster Timber Lanes</strong>
+                        <small>Candlepin · Luci's Pizza Bar</small>
+                    </span>
+
+                </a>
+
+                <p>
+                    A classic New England candlepin experience in Abington, Massachusetts.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h2>Explore</h2>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="go-bowling.html">Go Bowling</a></li>
+                    <li><a href="candlepin-101.html">Candlepin 101</a></li>
+                    <li><a href="parties-events.html">Parties & Events</a></li>
+                    <li><a href="leagues-tournaments.html">Leagues</a></li>
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h2>Plan a visit</h2>
+
+                <p>
+                    460 Bedford Street (Route 18)<br>
+                    Abington, MA 02351
+                </p>
+
+                <p>
+                    <a href="tel:7818780219">(781) 878-0219</a>
+                </p>
+
+                <p>
+                    <a href="visit-contact.html">Hours & directions ↗</a>
+                </p>
+
+            </div>
+
+            <div>
+
+                <h2>Find us</h2>
+
+                <p>Facebook: WebsterTimberLanesMA</p>
+                <p>Instagram: webstertimberlanes</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span data-current-year></span> Webster Timber Lanes
+            </span>
+
+            <span class="concept-note">
+                Concept design prepared by Pooya Ai Agency.
+            </span>
+
+        </div>
+
+    </footer>
+
+    <div class="mobile-bar">
+        <a href="tel:7818780219">Call</a>
+        <a href="go-bowling.html#booking">Book a Lane</a>
+    </div>
+
+</body>
+
+</html>

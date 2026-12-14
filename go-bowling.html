@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1C2333">
+
+    <title>Go Bowling | Webster Timber Lanes</title>
+
+    <meta name="description"
+        content="Plan a candlepin visit at Webster Timber Lanes in Abington. Explore how lane reservations work, see rate placeholders, check walk-in details and request a lane.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Go Bowling | Webster Timber Lanes">
+    <meta property="og:description"
+        content="Plan a candlepin visit at Webster Timber Lanes. Explore lane details, rates to confirm, walk-in information and send a lane booking request.">
+    <meta property="og:image" content="assets/images/og-webster.png">
+    <meta property="og:site_name" content="Webster Timber Lanes">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Righteous&display=swap"
+        rel="stylesheet">
+
+    <script defer src="data/business.js"></script>
+    <script defer src="data/rates.js"></script>
+    <script defer src="data/events.js"></script>
+    <script defer src="data/leagues.js"></script>
+    <script defer src="js/main.js"></script>
+</head>
+
+<body class="page-booking">
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a class="brand" href="index.html" aria-label="Webster Timber Lanes home">
+                <span class="brand-mark" aria-hidden="true">WT</span>
+
+                <span>
+                    <strong>Webster Timber Lanes</strong>
+                    <small>Candlepin · Luci's Pizza Bar</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li>
+                        <a href="go-bowling.html" aria-current="page">
+                            Go Bowling
+                        </a>
+                    </li>
+                    <li><a href="candlepin-101.html">Candlepin 101</a></li>
+                    <li><a href="parties-events.html">Parties & Events</a></li>
+                    <li><a href="leagues-tournaments.html">Leagues</a></li>
+                    <li><a href="lucis-pizza-bar.html">Luci’s Pizza Bar</a></li>
+                    <li><a href="pro-shop.html">Pro Shop</a></li>
+                    <li><a href="visit-contact.html">Visit</a></li>
+                </ul>
+            </nav>
+
+            <a class="header-phone" href="tel:7818780219">
+                (781) 878-0219
+            </a>
+
+            <a class="button button-small" href="go-bowling.html#booking">
+                Book a Lane <span aria-hidden="true">↗</span>
+            </a>
+
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="page-hero hero-booking">
+
+            <div class="hero-copy">
+                <p class="eyebrow">PLAN YOUR VISIT</p>
+
+                <h1>
+                    Your lane is<br>
+                    <em>waiting.</em>
+                </h1>
+
+                <p class="hero-lede">
+                    Candlepin is easy to get started with. Lanes are priced per hour,
+                    include unlimited bowling and rental shoes, and welcome up to
+                    six people per lane.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button" href="#booking">
+                        Request a Lane <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a class="button button-outline" href="candlepin-101.html">
+                        Learn the basics
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual" role="img" aria-label="[Photo of candlepin bowling lanes – ask client]">
+                <div class="visual-caption">
+                    <span>NEW ENGLAND TRADITION</span>
+                    <strong>Small balls. Tall pins. Big fun.</strong>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="section facts-row">
+
+            <div>
+                <span>01</span>
+                <h2>Priced by the lane</h2>
+                <p>
+                    Lane reservations are priced per hour, not per person.
+                </p>
+            </div>
+
+            <div>
+                <span>02</span>
+                <h2>Bring your crew</h2>
+                <p>Up to six people per lane.</p>
+            </div>
+
+            <div>
+                <span>03</span>
+                <h2>Shoes included</h2>
+                <p>Unlimited bowling and rental shoes are included.</p>
+            </div>
+
+        </section>
+
+        <section class="section booking-section" id="booking">
+
+            <div class="section-heading">
+                <p class="eyebrow">LANE REQUEST</p>
+
+                <h2>
+                    Let’s find your <em>time to bowl.</em>
+                </h2>
+
+                <p>
+                    Choose your preferred visit details to see an example estimate.
+                    Rates are not published and must be confirmed.
+                </p>
+            </div>
+
+            <form id="booking-form" class="feature-form">
+
+                <div class="form-grid">
+
+                    <label>
+                        Date
+                        <input name="date" type="date" required>
+                    </label>
+
+                    <label>
+                        Start time
+                        <select name="time" required>
+                            <option value="">Choose a date first</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Length
+                        <select name="length">
+                            <option value="1">1 hour</option>
+                            <option value="1.5">1.5 hours</option>
+                            <option value="2" selected>2 hours</option>
+                            <option value="2.5">2.5 hours</option>
+                            <option value="3">3 hours</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Number of bowlers
+                        <input name="bowlers" type="number" min="1" max="60" value="4" required>
+                    </label>
+
+                </div>
+
+                <div class="estimate-panel" aria-live="polite">
+
+                    <div>
+                        <small>LANES NEEDED</small>
+                        <strong id="lanes-needed">1</strong>
+                    </div>
+
+                    <div>
+                        <small>EXAMPLE TOTAL</small>
+                        <strong id="estimate-total">[Confirm]</strong>
+                    </div>
+
+                    <div>
+                        <small>PER PERSON</small>
+                        <strong id="estimate-person">[Confirm]</strong>
+                    </div>
+
+                    <p>
+                        Example only – price [Confirm with client].
+                        The estimate uses a placeholder rate and is not a quote.
+                    </p>
+
+                </div>
+
+                <div class="form-grid">
+
+                    <label>
+                        Your name
+                        <input name="name" autocomplete="name" required>
+                    </label>
+
+                    <label>
+                        Email
+                        <input name="email" type="email" autocomplete="email" required>
+                    </label>
+
+                    <label>
+                        US phone number
+                        <input name="phone" inputmode="numeric" autocomplete="tel" pattern="[0-9]{10}" minlength="10"
+                            maxlength="10" placeholder="10 digits, no spaces" required>
+                        <small>Enter exactly 10 digits.</small>
+                    </label>
+
+                </div>
+
+                <div class="form-summary" id="booking-summary">
+                    Select your visit details to build a request summary.
+                </div>
+
+                <button class="button" type="submit">
+                    Send lane request ↗
+                </button>
+
+                <p class="form-note">
+                    This is a request only – Webster Timber Lanes will call to confirm.
+                </p>
+
+                <p class="form-success" role="status" hidden>
+                    Thank you. Your request has been prepared in this browser.
+                    Webster Timber Lanes will need to confirm the details directly.
+                </p>
+
+            </form>
+
+        </section>
+
+        <section class="section walk-in-note">
+
+            <p class="eyebrow">DROP BY</p>
+
+            <h2>
+                Prefer to decide <em>on the day?</em>
+            </h2>
+
+            <p>
+                Walk-in lanes are first-come, first-served and subject to availability.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <a class="brand brand-light" href="index.html">
+                    <span class="brand-mark" aria-hidden="true">WT</span>
+
+                    <span>
+                        <strong>Webster Timber Lanes</strong>
+                        <small>Candlepin · Luci's Pizza Bar</small>
+                    </span>
+                </a>
+
+                <p>
+                    A classic New England candlepin experience in Abington,
+                    Massachusetts.
+                </p>
+
+            </div>
+
+            <div>
+                <h2>Explore</h2>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="go-bowling.html">Go Bowling</a></li>
+                    <li><a href="candlepin-101.html">Candlepin 101</a></li>
+                    <li><a href="parties-events.html">Parties & Events</a></li>
+                    <li><a href="leagues-tournaments.html">Leagues</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h2>Plan a visit</h2>
+
+                <p>
+                    460 Bedford Street (Route 18)<br>
+                    Abington, MA 02351
+                </p>
+
+                <p>
+                    <a href="tel:7818780219">(781) 878-0219</a>
+                </p>
+
+                <p>
+                    <a href="visit-contact.html">Hours & directions ↗</a>
+                </p>
+            </div>
+
+            <div>
+                <h2>Find us</h2>
+
+                <p>Facebook: WebsterTimberLanesMA</p>
+                <p>Instagram: webstertimberlanes</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span data-current-year></span> Webster Timber Lanes
+            </span>
+
+            <span class="concept-note">
+                Concept design prepared by Pooya Ai Agency. 
+            </span>
+
+        </div>
+
+    </footer>
+
+    <div class="mobile-bar">
+        <a href="tel:7818780219">Call</a>
+        <a href="go-bowling.html#booking">Book a Lane</a>
+    </div>
+
+</body>
+
+</html>

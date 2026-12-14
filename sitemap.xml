@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://YOUR-LIVE-DOMAIN.example with the final deployed URL before publishing. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-LIVE-DOMAIN.example/index.html</loc></url>
+  <url><loc>https://YOUR-LIVE-DOMAIN.example/go-bowling.html</loc></url>
+  <url><loc>https://YOUR-LIVE-DOMAIN.example/candlepin-101.html</loc></url>
+  <url><loc>https://YOUR-LIVE-DOMAIN.example/parties-events.html</loc></url>
+  <url><loc>https://YOUR-LIVE-DOMAIN.example/leagues-tournaments.html</loc></url>
+  <url><loc>https://YOUR-LIVE-DOMAIN.example/lucis-pizza-bar.html</loc></url>
+  <url><loc>https://YOUR-LIVE-DOMAIN.example/pro-shop.html</loc></url>
+  <url><loc>https://YOUR-LIVE-DOMAIN.example/visit-contact.html</loc></url>
+</urlset>
